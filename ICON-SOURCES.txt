@@ -31,3 +31,13 @@ Canva: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-ori
 Render: https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/render.svg
 Unity: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg
 Blender: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg
+
+Added skill logos:
+selenium: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/selenium.svg
+katalon: https://katalon.info/hubfs/katalon_small_transparent.svg
+scikitlearn: https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg
+pandas: https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg
+numpy: https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg
+matplotlib: https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg
+seaborn: https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-lightbg.svg
+Katalon mark: official website favicon, brand assets https://www.katalon.com/brand-assets .
