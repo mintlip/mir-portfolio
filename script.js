@@ -10,6 +10,23 @@ const interfaceIcons = {
 // Edit project text and links here. Empty URLs are intentionally not shown.
 const projects = [
   {
+    "id": "home",
+    "category": "web",
+    "type": "WEB GAME / PERSONAL PROJECT",
+    "name": "home.",
+    "summary": "A 3D game about life at a cottage through four seasons.",
+    "visual": "work-image",
+    "art": "<img src=\"assets/home.jpg\" alt=\"A farmer facing a cottage and a pond under pink blossoms at dawn\" loading=\"lazy\" decoding=\"async\">",
+    "role": "Game concept & design",
+    "detail": "Follow the path to your cottage, feed the fish by the pond or sit in the grass and watch the northern lights. You can change the season, time of day and weather whenever you like.",
+    "process": "I wanted the meadow to feel alive even when you stand still. I used WebGL 2 to animate gusts of wind through the grass and Web Audio to play an original piano score that changes with the time and weather.",
+    "image": "assets/home.jpg",
+    "live": "https://mintlip.github.io/mir-portfolio/projects/home/",
+    "playable": true,
+    "source": "https://github.com/mintlip/mir-portfolio/blob/main/projects/home/index.html",
+    "medium": ""
+  },
+  {
     "id": "duckspace",
     "category": "web",
     "type": "WEB GAME / PERSONAL PROJECT",
